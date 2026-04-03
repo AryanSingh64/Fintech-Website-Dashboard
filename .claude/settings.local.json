@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(du -sh dist/assets/*)",
+      "Bash(npx source-map-explorer:*)"
+    ]
+  }
+}
