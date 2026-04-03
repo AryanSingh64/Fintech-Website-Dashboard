@@ -1790,7 +1790,7 @@ textarea:focus-visible {
 }
 
 /* Hamburger initially hidden */
-.mobile-hamburger {
+.top-action-btn.mobile-hamburger {
   display: none;
 }
 
