@@ -6,13 +6,19 @@ import TransactionModal from '../components/TransactionModal';
 import DeleteConfirmModal from '../components/DeleteConfirmModal';
 import Toast from '../components/Toast';
 import {
-  Search, X, Plus, Pencil, Trash2, ArrowUpDown, Inbox,
-  TrendingUp, TrendingDown
+  Search, X, Plus, Pencil, Trash2, Inbox,
+  TrendingUp, TrendingDown, Circle, UtensilsCrossed, Home,
+  ShoppingBag, Car, Zap, Gamepad2, Heart, GraduationCap,
+  Plane, Banknote, Laptop
 } from 'lucide-react';
-import * as Icons from 'lucide-react';
+
+const iconMap = {
+  UtensilsCrossed, Home, ShoppingBag, Car, Zap, Gamepad2,
+  Heart, GraduationCap, Plane, Banknote, Laptop,
+};
 
 function getCategoryIcon(iconName) {
-  return Icons[iconName] || Icons.Circle;
+  return iconMap[iconName] || Circle;
 }
 
 export default function TransactionsPage() {
